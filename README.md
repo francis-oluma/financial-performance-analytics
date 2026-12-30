@@ -211,6 +211,47 @@ The dataset is used for educational and portfolio demonstration purposes. The or
 - Business Insight Generation
 - Technical Documentation
 
+
+---
+
+## Technical Implementation
+
+The following technical resources provide further
+details on the analytical methods, financial
+calculations and data preparation techniques.
+
+| Technical Resource | Description |
+|---|---|
+| [SQL Financial Analysis](Financial_Analysis.sql) | Financial queries, profitability analysis and KPI validation |
+| [DAX Measures](DAX_Measures.md) | Financial KPIs, calculated measures and time intelligence |
+| [Power Query Transformations](Power_Query_Transformations.md) | Data cleaning, transformation and dimensional modelling |
+
+### Technical Competencies
+
+- SQL querying and data aggregation
+- Financial performance analysis
+- DAX calculations and time intelligence
+- Power Query and M language
+- Star schema and dimensional modelling
+- Interactive business intelligence reporting
+- Financial data validation
+- Business insights and KPI development
+
+### Data Source
+
+Microsoft Financial Sample dataset.
+
+This project was developed independently for
+educational and professional portfolio purposes.
+
+### Code Documentation Note
+
+The technical files include project-related code
+and supplementary analytical examples.
+Supplementary examples are provided to illustrate
+additional analytical techniques.
+
+
 ## Project Status
 
 Power BI dashboard development completed.
