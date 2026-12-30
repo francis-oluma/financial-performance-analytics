@@ -264,3 +264,22 @@ Data Analytics | Business Intelligence | Research
 
 Krakow, Poland
 
+
+---
+
+## Copyright and Attribution
+
+© 2026 Francis Oluma.
+
+The original dashboard design, data model, analytical
+implementation and project documentation were developed
+for educational and professional portfolio purposes.
+
+Please provide appropriate attribution when referencing
+the author's original work.
+
+Data source: Microsoft Financial Sample dataset.
+Third-party materials remain subject to their
+respective rights and licence terms.
+
+
