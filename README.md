@@ -265,21 +265,25 @@ Data Analytics | Business Intelligence | Research
 Krakow, Poland
 
 
----
-
 ## Copyright and Attribution
 
 © 2026 Francis Oluma.
 
-The original dashboard design, data model, analytical
-implementation and project documentation were developed
-for educational and professional portfolio purposes.
+Copyright applies to the author's original dashboard
+design, analytical implementation and documentation.
 
-Please provide appropriate attribution when referencing
-the author's original work.
+Data source: Microsoft Power BI Financial Sample.
 
-Data source: Microsoft Financial Sample dataset.
+Sample data provided by obviEnce, LLC.
+obviEnce ©
+
+This independent portfolio project demonstrates
+Power BI functionality for educational purposes.
+It is not affiliated with or endorsed by Microsoft.
+
 Third-party materials remain subject to their
 respective rights and licence terms.
+
+
 
 
