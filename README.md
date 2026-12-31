@@ -1,6 +1,6 @@
 # Financial and Sales Performance Analytics
 
-**Business Intelligence | Power BI | Power Query | DAX | Data Modelling**
+**Business Intelligence | Power BI | Power Query | DAX | SQL | Data Modelling**
 
 ## Executive Dashboard
 
@@ -8,135 +8,99 @@
 
 ## Project Overview
 
-This end-to-end business intelligence portfolio project demonstrates the transformation of raw financial data into actionable business insights using Microsoft Power BI.
+This end-to-end business intelligence portfolio project demonstrates how financial data can be transformed into actionable insights using Microsoft Power BI. It evaluates sales, profitability, product performance, geographical markets, customer segments and financial trends.
 
-The project evaluates sales performance, profitability, product performance, geographical markets and customer segments to support strategic business decision-making.
+The solution integrates data preparation, dimensional modelling, DAX calculations, interactive reporting and financial measure validation.
 
-The solution incorporates data preparation, dimensional modelling, DAX calculations, interactive reporting and financial measure validation.
+## Dataset
+
+[Download the synthetic financial dataset](Synthetic_Financials_Portfolio.xlsx).
+
+The dataset contains 1,200 simulated financial records covering January 2013 to December 2014, across five countries, six products and five customer segments. The fictional records were generated using AI assistance for this portfolio demonstration. No original Microsoft Financial Sample data rows are included in the replacement dataset.
 
 ## Key Performance Indicators
 
 | Financial Metric | Result |
 |---|---:|
-| Total Sales | $118.73 million |
-| Total Profit | $16.89 million |
-| Profit Margin | 14.23% |
-| Total Units Sold | 1.13 million |
-| Leading Market by Sales | United States |
-| Most Profitable Product | Paseo |
+| Total Gross Sales | $212.93 million |
+| Total Discounts | $19.78 million |
+| Total Sales | $193.15 million |
+| Total COGS | $135.98 million |
+| Total Profit | $57.18 million |
+| Profit Margin | 29.60% |
+| Total Units Sold | 1,567,085 |
+| Leading Market by Sales | Canada |
+| Most Profitable Product | Delta |
 
 ## Business Objectives
 
-- Evaluate overall financial and sales performance.
-- Identify the most profitable products.
-- Compare sales performance across geographical markets.
-- Assess customer segment performance.
-- Analyse monthly and annual financial trends.
-- Evaluate profitability and discount performance.
-- Develop actionable business recommendations.
+- Evaluate financial and sales performance.
+- Identify profitable products and markets.
+- Compare customer segment performance.
+- Analyse monthly and annual trends.
+- Assess discounts, costs and profitability.
+- Develop evidence-based business recommendations.
 
 ## Tools and Technologies
 
 - Microsoft Power BI Desktop
-- Power Query
+- Power Query and M language
 - Data Analysis Expressions (DAX)
+- SQL analytical queries
 - Microsoft Excel
-- Dimensional Data Modelling
 - GitHub
 
 ## Project Methodology
 
-1. Data collection and exploration.
-2. Data cleaning and transformation.
-3. Development of a dimensional data model.
-4. Creation of table relationships.
-5. Development of financial DAX measures.
-6. Financial measure validation.
-7. Interactive dashboard development.
-8. Business insights and recommendations.
+1. Data exploration and quality assessment.
+2. Data cleaning, column standardisation and type assignment.
+3. Development of a dimensional model and table relationships.
+4. Creation of financial and time-intelligence measures.
+5. Measure validation and dashboard development.
+6. Interpretation of financial performance and business insights.
+7. Replacement of the initial practice data source with a synthetic dataset, followed by refresh and validation of the existing model.
 
 ## Data Modelling and Architecture
 
-The semantic model follows a star schema architecture, consisting of a central financial fact table and four dimension tables.
+The model follows a star schema, with a central `FactFinancials` table connected to four dimension tables:
 
-### Fact Table
+- `DimDate`
+- `DimCountry`
+- `DimProduct`
+- `DimSegment`
 
-- FactFinancials
-
-### Dimension Tables
-
-- DimDate
-- DimCountry
-- DimProduct
-- DimSegment
-
-The model uses one-to-many relationships and single-direction filtering from dimension tables to the fact table.
-
-Technical identifiers and redundant fields are hidden where appropriate to improve model usability.
+One-to-many relationships and single-direction filtering support consistent analytical results across the report. Technical identifiers and redundant fields are hidden where appropriate.
 
 ![Star Schema Data Model](Data_Model.png)
 
 ## DAX and Financial Analytics
 
-Financial measures developed for this project include:
-
-- Total Sales
-- Total Gross Sales
-- Total Profit
-- Total Cost of Goods Sold
-- Total Discounts
-- Total Units Sold
-- Profit Margin Percentage
-- Discount Rate Percentage
-- Average Selling Price
-- Sales Year-to-Date
-- Profit Year-to-Date
-- Previous Year Sales
-- Previous Year Profit
-- Year-over-Year Sales Growth
-- Year-over-Year Profit Growth
-
-These measures enable dynamic financial calculations based on the selected reporting context.
+Financial measures include gross and net sales, discounts, COGS, profit, units sold, profit margin, discount rate, average selling price, year-to-date sales and profit, previous-year comparisons and year-over-year growth.
 
 ## Interactive Dashboard Features
 
-The executive dashboard incorporates:
-
 - Dynamic year, country and segment slicers.
-- Cross-filtering and cross-highlighting.
-- Interactive KPI cards.
+- Interactive KPI cards and cross-filtering.
 - Monthly sales and profit trends.
-- Country-level sales comparisons.
-- Product-level profitability analysis.
+- Country and product performance comparisons.
 - Custom report-page tooltips.
 - Clear-all-slicers functionality.
 
 ### Dynamic Filtering
 
-The following example demonstrates financial performance for the Government segment in Canada during 2014.
+The example below shows the Government segment in Canada during 2014.
 
 ![Interactive Filtering](Interactive_Filtering.png)
 
 ### Custom Financial Tooltips
 
-Custom report-page tooltips provide additional financial information without overcrowding the executive dashboard.
-
-Users can explore sales, profit, profit margin and units sold by hovering over relevant visual elements.
+Hovering over a visual provides contextual sales, profit, profit margin and units sold without overcrowding the dashboard.
 
 ![Financial Tooltip](Financial_Tooltip.png)
 
 ## Measure Validation and Quality Assurance
 
-A dedicated validation page was developed to inspect financial calculations and evaluate the behaviour of DAX measures across different reporting periods.
-
-Validation includes:
-
-- Aggregate financial totals.
-- Monthly and annual performance.
-- Year-to-date calculations.
-- Previous-year comparisons.
-- Year-over-year growth calculations.
-- Profitability ratios.
+The validation page checks aggregate financial KPIs, monthly and annual results, year-to-date measures and previous-year comparisons. Financial totals were reconciled against the synthetic Excel dataset after refreshing the report. Slicers and tooltips were also tested following the source change.
 
 ![Measure Validation](Measure_Validation.png)
 
@@ -144,117 +108,56 @@ Validation includes:
 
 ### 1. Overall Financial Performance
 
-The dataset generated approximately $118.73 million in sales and $16.89 million in profit, representing an overall profit margin of 14.23%.
+Net sales reached approximately $193.15 million and profit reached $57.18 million, producing an overall profit margin of 29.60%.
 
 ### 2. Geographical Performance
 
-The United States recorded the highest sales at approximately $25.03 million, followed by Canada at $24.89 million.
-
-Mexico recorded the lowest sales among the five markets at approximately $20.95 million.
+Canada led sales at approximately $42.23 million, with a profit margin of 31.02%. Poland recorded the lowest sales among the five markets at approximately $34.71 million, with a margin of 26.98%.
 
 ### 3. Product Profitability
 
-Paseo emerged as the most profitable product, generating approximately $4.80 million in profit and contributing approximately 28.4% of total profit.
-
-Carretera recorded the lowest total profit at approximately $1.83 million.
+Delta generated the highest total profit, at approximately $12.37 million. Cedar generated the lowest total profit, at approximately $6.20 million.
 
 ### 4. Segment-Level Performance
 
-The Canadian Government segment generated approximately $8.26 million in sales and $1.65 million in profit during 2014.
+The Canadian Government segment generated approximately $6.15 million in sales and $2.53 million in profit during 2014. Its profit margin of 41.23% exceeded the overall dataset margin by 11.63 percentage points.
 
-Its profit margin of 19.99% exceeded the overall dataset margin of 14.23% by 5.76 percentage points.
+### 5. Annual Growth
 
-### 5. Revenue and Profitability
-
-Despite recording the highest sales, the United States achieved a profit margin of approximately 11.97%, below the overall dataset margin.
-
-This highlights the importance of evaluating profitability alongside revenue performance.
+Sales increased from approximately $91.00 million in 2013 to $102.15 million in 2014, representing year-over-year growth of 12.25%. Profit increased by 17.22% over the same period.
 
 ## Business Recommendations
 
-- Investigate the factors contributing to Paseo's strong profitability.
-- Evaluate pricing, discount and cost structures in high-revenue but lower-margin markets.
-- Assess opportunities to improve sales performance in Mexico.
-- Examine the drivers of profitability within the Canadian Government segment.
-- Investigate seasonal fluctuations to improve sales planning.
-- Monitor financial KPIs regularly to support evidence-based decisions.
+- Investigate the factors behind Delta's strong profitability.
+- Review pricing, discounts and cost structures in lower-margin markets.
+- Explore opportunities to improve sales and profitability in Poland.
+- Assess whether the Canadian Government segment's performance could be replicated in other markets.
+- Track financial KPIs and monthly trends to support planning.
 
 ## Analytical Limitations
 
-- The analysis uses a Microsoft sample dataset rather than confidential or live business data.
-- The reporting period covers September 2013 to December 2014.
-- The incomplete 2013 reporting period limits direct full-year comparisons with 2014.
-- Business recommendations are illustrative and require further investigation before implementation.
-
-## Dataset and Attribution
-
-**Source:** Microsoft Financial Sample Dataset
-
-[Access the original dataset from Microsoft Learn](https://learn.microsoft.com/en-us/power-bi/create-reports/sample-financial-download)
-
-The dataset is used for educational and portfolio demonstration purposes. The original dataset is attributed to Microsoft.
-
-## Skills Demonstrated
-
-- Business Intelligence
-- Financial Data Analytics
-- Data Cleaning and Transformation
-- Power Query
-- DAX
-- Star Schema Modelling
-- Semantic Modelling
-- Time Intelligence
-- KPI Development
-- Data Visualisation
-- Interactive Dashboard Design
-- Data Quality and Validation
-- Business Insight Generation
-- Technical Documentation
-
-
----
+- All records are synthetic and do not represent actual companies, customers or commercial transactions.
+- The dataset covers two full calendar years.
+- Findings and recommendations demonstrate analytical methods rather than real-world business performance.
 
 ## Technical Implementation
 
-The following technical resources provide further
-details on the analytical methods, financial
-calculations and data preparation techniques.
-
-| Technical Resource | Description |
+| Resource | Description |
 |---|---|
-| [SQL Financial Analysis](Financial_Analysis.sql) | Financial queries, profitability analysis and KPI validation |
-| [DAX Measures](DAX_Measures.md) | Financial KPIs, calculated measures and time intelligence |
-| [Power Query Transformations](Power_Query_Transformations.md) | Data cleaning, transformation and dimensional modelling |
+| [Synthetic Dataset](Synthetic_Financials_Portfolio.xlsx) | Simulated financial records used in the dashboard |
+| [SQL Financial Analysis](Financial_Analysis.sql) | Supplementary SQL queries for financial analysis |
+| [DAX Measures](DAX_Measures.md) | Financial KPIs and time intelligence |
+| [Power Query Transformations](Power_Query_Transformations.md) | Data preparation and modelling techniques |
 
-### Technical Competencies
+The SQL and Power Query documentation includes illustrative examples. The Power BI totals have been validated against the Excel data.
 
-- SQL querying and data aggregation
-- Financial performance analysis
-- DAX calculations and time intelligence
-- Power Query and M language
-- Star schema and dimensional modelling
-- Interactive business intelligence reporting
-- Financial data validation
-- Business insights and KPI development
+## Skills Demonstrated
 
-### Data Source
-
-Microsoft Financial Sample dataset.
-
-This project was developed independently for
-educational and professional portfolio purposes.
-
-### Code Documentation Note
-
-The technical files include project-related code
-and supplementary analytical examples.
-Supplementary examples are provided to illustrate
-additional analytical techniques.
-
+Business intelligence, financial data analysis, data cleaning, Power Query, DAX, SQL, star schema modelling, time intelligence, KPI development, data visualisation, data quality, interactive dashboard design and technical documentation.
 
 ## Project Status
 
-Power BI dashboard development completed.
+Completed. Synthetic dataset migration, dashboard refresh, financial reconciliation and interactive feature testing completed.
 
 ## Author
 
@@ -264,26 +167,10 @@ Data Analytics | Business Intelligence | Research
 
 Krakow, Poland
 
-
 ## Copyright and Attribution
 
-© 2026 Francis Oluma.
+© 2026 Francis Oluma. Copyright applies to the author's original dashboard design, analytical implementation and documentation.
 
-Copyright applies to the author's original dashboard
-design, analytical implementation and documentation.
+The dashboard was initially developed as a learning exercise using the [Microsoft Power BI Financial Sample](https://learn.microsoft.com/en-us/power-bi/create-reports/sample-financial-download), originally provided by obviEnce, LLC (obviEnce ©). The current portfolio uses independently generated synthetic data instead of the original sample records.
 
-Data source: Microsoft Power BI Financial Sample.
-
-Sample data provided by obviEnce, LLC.
-obviEnce ©
-
-This independent portfolio project demonstrates
-Power BI functionality for educational purposes.
-It is not affiliated with or endorsed by Microsoft.
-
-Third-party materials remain subject to their
-respective rights and licence terms.
-
-
-
-
+This independent educational portfolio project is not affiliated with or endorsed by Microsoft. Third-party materials remain subject to their respective rights and licence terms.
