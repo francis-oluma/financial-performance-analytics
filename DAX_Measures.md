@@ -122,5 +122,5 @@ DIVIDE(
 - Percentage measures are formatted as percentages.
 - Time intelligence uses a dedicated date dimension.
 - Measures respond dynamically to dashboard filters.
-- The 2013 dataset contains partial-year observations.
+- The synthetic dataset contains full-year observations for 2013 and 2014.
 - Year-over-year comparisons require comparable periods.
